@@ -1,0 +1,20 @@
+# Adding Translations
+
+I would like this application to be as accessible to everyone as possible, so I really appreciate it if people want to help out with adding translations!
+On this page you can find a how-to on how to go about adding translations.
+
+## How to add translations
+
+1. First of all, download a template file from the [Translation Template Downloader](https://raphiiko.github.io/Oyasumi/i18n_template_download.html). Here you can get get a fully empty template, or the existing language file with the missing keys added for you to fill in. You can too download the English template here as an example: this one is always up to date. 
+
+2. Open the file in your favourite text editor (like [notepad++](https://notepad-plus-plus.org/), or [VSCode](https://code.visualstudio.com/))
+
+3. Fill in translations for all the keys that have `{PLACEHOLDER}` as their value.
+
+4. Save the file somewhere
+
+5. Test the translations by loading the translation file into Oyasumi. You can find this option under `Settings` -> `Debug` -> `Language` -> `Load Language File`:
+
+![Oyasumi Translation Loading Screenshot](https://github.com/Raphiiko/Oyasumi/raw/develop/docs/img/screenshot_translation_testing.png)
+
+6. Send the translation file for me to include. You can either [submit it in an issue](https://github.com/Raphiiko/Oyasumi/issues), contact me on Discord (Raphii#0001), or [send it by email](mailto:iam@raphii.co)! Assuming everything is fine and your changes are getting included with the next update, let me know the name you would like me to credit you under in the About view.
