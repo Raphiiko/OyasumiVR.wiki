@@ -1,5 +1,3 @@
-# Adding Translations
-
 I would like this application to be as accessible to everyone as possible, so I really appreciate it if people want to help out with adding translations!
 On this page you can find a how-to on how to go about adding translations.
 
