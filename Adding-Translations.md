@@ -1,5 +1,5 @@
 I would like this application to be as accessible to everyone as possible, so I really appreciate it if people want to help out with adding translations!
-On this page you can find a how-to on how to go about adding translations.
+On this page you can find how to go about adding translations.
 
 ## How to add translations
 
@@ -15,4 +15,6 @@ On this page you can find a how-to on how to go about adding translations.
 
 ![Oyasumi Translation Loading Screenshot](https://github.com/Raphiiko/Oyasumi/raw/develop/docs/img/screenshot_translation_testing.png)
 
-6. Send the translation file for me to include. You can either [submit it in an issue](https://github.com/Raphiiko/Oyasumi/issues), contact me on Discord (Raphii#0001), or [send it by email](mailto:iam@raphii.co). Assuming everything is fine and your changes are getting included with the next update, let me know the name you would like me to credit you under in the About view!
+6. Send the translation file for me to include. You can either [submit it in an issue](https://github.com/Raphiiko/Oyasumi/issues), contact me on Discord (Raphii#0001), or [send it by email](mailto:iam@raphii.co). Alternatively, if you know how to, feel free to submit a pull request!
+
+Assuming everything is fine and your changes are getting included with the next update, let me know the name you would like me to credit you under in the About view!
