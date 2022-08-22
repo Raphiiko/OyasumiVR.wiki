@@ -15,4 +15,4 @@ On this page you can find a how-to on how to go about adding translations.
 
 ![Oyasumi Translation Loading Screenshot](https://github.com/Raphiiko/Oyasumi/raw/develop/docs/img/screenshot_translation_testing.png)
 
-6. Send the translation file for me to include. You can either [submit it in an issue](https://github.com/Raphiiko/Oyasumi/issues), contact me on Discord (Raphii#0001), or [send it by email](mailto:iam@raphii.co)! Assuming everything is fine and your changes are getting included with the next update, let me know the name you would like me to credit you under in the About view.
+6. Send the translation file for me to include. You can either [submit it in an issue](https://github.com/Raphiiko/Oyasumi/issues), contact me on Discord (Raphii#0001), or [send it by email](mailto:iam@raphii.co). Assuming everything is fine and your changes are getting included with the next update, let me know the name you would like me to credit you under in the About view!
