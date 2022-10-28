@@ -3,7 +3,7 @@ A premade asset was made that you can use to add this functionality to your avat
 
 For more information on how exactly these features are controlled over OSC, please check out the page on ["Controlling Oyasumi over OSC"](https://github.com/Raphiiko/Oyasumi/wiki/Controlling-Oyasumi-over-OSC).
 
-## Preview:
+## Preview
 <table>
 <tr>
 <td><b>English</b></td>
