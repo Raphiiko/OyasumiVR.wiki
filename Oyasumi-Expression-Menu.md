@@ -29,6 +29,74 @@ For more information on how exactly these features are controlled over OSC, plea
 
 ## Installation Guide
 
+### 1. Import the package
+
 1. First of all, download the latest [Unity Package]() for the expression menu. 
 
-2. Import the package, by dragging it into Unity.
+2. Import the package, by dragging it into Unity.<br>
+  ![image](https://user-images.githubusercontent.com/111654848/198646339-d6fedcf2-a9c3-4d82-a5d3-ba992872bb4a.png)
+
+### 2. Setting Menu Parameters
+
+You have to add the required menu parameters to your avatar. How to do this depends on if you already have menu parameters set for your avatar.
+
+#### a. No existing menu parameters
+
+If your avatar does not have any existing menu parameters, you can simply drag the `OyasumiParameters` right into the Parameters slot on your VRC Avatar Descriptor.
+
+![chrome_rCxTkTpss4](https://user-images.githubusercontent.com/111654848/198650916-809c1b31-56db-436f-9d61-c6c6496958fe.png)
+
+#### b. Merge parameters with VRCAvatar3Tools
+
+If your avatar already has menu parameters, you need to add Oyasumi's parameters to them. The easiest way to do this is with AvatarTools3.
+
+You can do this as follows:
+
+1. [Download VRCAvatar3Tools](https://booth.pm/ja/items/2207020) and import the Unity package like you did for Oyasumi's expression menu.
+
+2. From the menu bar, choose VRCAvatars3Tools -> ExpressionParametersCombiner<br>
+![image](https://user-images.githubusercontent.com/111654848/198653056-d872248a-eff4-4bb7-b9ea-14e30062af05.png)
+
+3. In the "Src ExpressionParameters" put the `OyasumiParameters` object, In "Dst ExpressionParameters" put your existing menu parameters object, then click "Combine".<br>
+![image](https://user-images.githubusercontent.com/111654848/198653768-fc149ce1-3cc1-4456-95ae-0661f271e36e.png)
+
+#### c. Add the parameters by hand
+
+Alternatively, if you already have menu parameters on your avatar, you can add Oyasumi's required parameters manually.
+
+Open your existing menu parameters, and add the parameters from `OyasumiParameters` to the end of your existing list.
+They should look something as follows:
+![image](https://user-images.githubusercontent.com/111654848/198656311-23b73371-c348-44a9-9687-13b009d71e34.png)
+
+
+### 3. Adding the menu
+
+Like with the menu parameters, how to add the menu to your avatar depends on if your avatar already has an expression menu for it set up.
+
+#### a. No existing expression menu
+If your avatar does not have any existing expression menu, you can simply drag the desired menu right into the Menu slot on your VRC Avatar Descriptor. 
+
+There is one menu included for each language. Assuming you want the English menu, use `OyasumiMenuEN`.
+
+![chrome_7gBddiKFgv](https://user-images.githubusercontent.com/111654848/198660118-89ac9d04-b9db-44d3-a383-1b107e612eca.png)
+
+#### b. Add a submenu to your existing expression menu
+If your avatar already has an expression menu, you probably want to add Oyasumi's expression menu as a submenu. You do this as follows
+
+1. Open your existing menu and add a new control<br>
+![image](https://user-images.githubusercontent.com/111654848/198661514-0a303506-efb3-4718-b00c-e18243c0c6bd.png)
+
+2. Configure the control as a submenu<br>
+For "Name", we'll pick "Oyasumi", but you can set anything you want here.<br>
+For "Type", select "Sub Menu".<br>
+For "Sub Menu", put in the Oyasumi menu for the language you want to use. Assuming you want the English menu, use `OyasumiMenuEN`.<br>
+For "Icon", you can optionally set the Oyasumi icon. You'll find it under `Oyasumi/ExpressionMenu/Icons/OyasumiIconLogo`.<br>
+![image](https://user-images.githubusercontent.com/111654848/198662460-2f773a8d-1fe9-4bb1-9159-5f406a127c04.png)
+
+### 4. You're done!
+
+
+
+
+
+
