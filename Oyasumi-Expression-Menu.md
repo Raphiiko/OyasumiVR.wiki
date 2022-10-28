@@ -31,7 +31,7 @@ For more information on how exactly these features are controlled over OSC, plea
 
 ### 1. Import the package
 
-1. First of all, download the latest [Unity Package]() for the expression menu. 
+1. First of all, download the latest [Unity Package](https://github.com/Raphiiko/Oyasumi/blob/develop/unity/OyasumiExpressionMenu_v1.0.0.unitypackage?raw=true) for the expression menu. 
 
 2. Import the package, by dragging it into Unity.<br>
   ![image](https://user-images.githubusercontent.com/111654848/198646339-d6fedcf2-a9c3-4d82-a5d3-ba992872bb4a.png)
