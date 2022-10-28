@@ -1,7 +1,7 @@
 Some Oyasumi features can be controlled over OSC. Because of this, it is possible to control these features from the expression menu on your avatar.
 A premade asset was made that you can use to add this functionality to your avatar. This page will go over how to install this on your avatar.
 
-For more information on how exactly these features are controlled over OSC, please check out the page on ["Controlling Oyasumi over OSC"]().
+For more information on how exactly these features are controlled over OSC, please check out the page on ["Controlling Oyasumi over OSC"](https://github.com/Raphiiko/Oyasumi/wiki/Controlling-Oyasumi-over-OSC).
 
 ## Preview:
 <table>
