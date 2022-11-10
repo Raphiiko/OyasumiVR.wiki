@@ -93,10 +93,17 @@ For "Sub Menu", put in the Oyasumi menu for the language you want to use. Assumi
 For "Icon", you can optionally set the Oyasumi icon. You'll find it under `Oyasumi/ExpressionMenu/Icons/OyasumiIconLogo`.<br>
 ![image](https://user-images.githubusercontent.com/111654848/198662460-2f773a8d-1fe9-4bb1-9159-5f406a127c04.png)
 
-### 4. You're done!
+### 4. Enable OSC and reset your avatar config.
 
+For the new parameters to become controllable over OSC, you have to enable OSC in VRChat, and reset your avatar config.
+You can do this as follows:
+1. Open your expression menu and choose "Options", then "OSC"
+2. Enable OSC with the toggle
+3. Choose "Reset Avatar" from the same menu.
 
+![VRChat_HM0HElmL05](https://user-images.githubusercontent.com/111654848/201162416-788db928-13fe-44b5-8f12-28a7f28b1f95.gif)
 
+Everything should now be controllable by Oyasumi over OSC!
 
 
 
