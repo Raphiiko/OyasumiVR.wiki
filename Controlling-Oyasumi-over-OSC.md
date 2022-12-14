@@ -24,6 +24,10 @@ There are are a few toggles that can be controlled over OSC. All of them expect 
 <td><i>/avatar/parameters/Oyasumi/StatusAutomations</i></td>
 <td>Sets whether status automations are currently enabled (true) or disabled (false).</td>
 </tr>
+<tr>
+<td><i>/avatar/parameters/Oyasumi/AutoAcceptInviteRequests</i></td>
+<td>Sets whether automatically accepting invite requests is currently enabled (true) or disabled (false).</td>
+</tr>
 </table>
 
 ### Commands
