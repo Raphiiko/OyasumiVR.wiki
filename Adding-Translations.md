@@ -20,19 +20,3 @@ On this page you can find how to go about adding translations.
 
 Assuming everything is fine and your changes are getting included with the next update, let me know the name you would like me to credit you under in the About view!
 
-## Looking for a Japanese translator!
-
-On average about half of Oyasumi's users use Oyasumi in Japanese. I've therefore chosen it as a first-party language for Oyasumi to support. What this means, is that unlike community contributed languages (such as Korean and Simplified/Traditional Chinese), each and every update always ships with complete Japanese translations.
-
-However, there are currently no volunteer translators that can help out with Japanese translations. Therefore I resort to having Oyasumi translated professionally before each and every update, which is both time consuming and expensive. It is the biggest recurring expense on this project that I pay out of pocket. While I make no profits from this project to cover these costs, this is important to me, as I really want Oyasumi to be as accessible as it can be to everyone who wants to use it, language barrier or not.
-
-If you enjoy Oyasumi and you think you would be able to help out with translation, please get in contact in the [Discord](https://discord.gg/7MqdPJhYxC)!
-Thank you.
-
-### 日本語訳（提供：DeepL):
-Oyasumiのユーザーの平均約半数は日本語でOyasumiを使用しています。そこで、Oyasumiのファーストパーティ言語として、日本語をサポートすることにしました。これは、コミュニティから提供される言語とは異なり、すべてのアップデートに日本語の完全な翻訳が含まれることを意味します。
-
-しかし、現在、日本語の翻訳を手伝ってくれるボランティアはいません。そのため、毎回、更新前にプロに翻訳を依頼していますが、これには時間と費用がかかります。このプロジェクトで一番大きな出費は、この翻訳作業です。このようなコストをカバーするために、このプロジェクトから利益を得ることはできませんが、言葉の壁があろうとなかろうと、Oyasumiを使いたいと思うすべての人がアクセスできるようにすることが、私にとっては重要なことなのです。
-
-もしあなたがOyasumiを楽しんでいて、翻訳を手伝ってくれそうなら、Discordで連絡を取ってください。ありがとうございました。
-
