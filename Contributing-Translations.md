@@ -1,0 +1,70 @@
+In order to allow as many people as possible to use Oyasumi, it supports multiple languages out of the box. Most of the languages that are supported are community contributions by volunteers. While we try our best together to keep the translations up to date for every language, they sometimes get out of date as Oyasumi gets developed further, resulting in missing translations. 
+
+If you are interested in helping out, either by contributing missing translations, improving our current translations, or even adding support for an entirely new language, you're in the right place! Any and all help is very much appreciated. The more languages Oyasumi can support, the bigger the chance that more people from various places world wide can use it. My personal goal for Oyasumi, is for it to help as many people as possible. 
+
+## 1. How to get started
+
+First of all, regardless of what you want to do, you're going to have to start by installing the latest [development build](https://github.com/Raphiiko/Oyasumi/releases/tag/oyasumi-vDEV) of Oyasumi. If you already have the release build installed, you can just install this development build right over it.
+
+The development build contains all the latest changes, so by using this build you can be sure you're working with the most up to date language files.
+
+If you have this set up, you can move on to one of the two next steps, depending on what you want to do:
+
+## 2a. I want to add support for a new language
+
+Open the [Oyasumi Language Template Downloader](https://raphiiko.github.io/Oyasumi/i18n_template_download.html), and under **Option B*, click `Download fresh template`.
+
+![image](https://user-images.githubusercontent.com/111654848/232847404-d99d32bf-a562-49d2-870f-d00f01bf4f54.png)
+ 
+This will give you a fresh template file to work with. If you open it up, you can see all the keys have `{PLACEHOLDER}` set as their value. This is what you are going to replace with the translations for the language you're translating to. More details will follow in step 3.
+
+## 2b. I want to add missing translations and/or improve existing translations
+
+Open the [Oyasumi Language Template Downloader](https://raphiiko.github.io/Oyasumi/i18n_template_download.html), and under **Option A*, choose the language you want to contribute to, and click `Dwonload template`.
+
+![image](https://user-images.githubusercontent.com/111654848/232848045-93d307f8-c20a-490d-9d10-c25cf9052bed.png)
+ 
+This will give you the language file with all current translations for the language you picked, plus placeholders for any missing translations. If you open it up, you can maybe see that some of the keys have `{PLACEHOLDER}` set as their value. This is what you are going to have to replace to add missing translations. Any existing translations at other keys can be updated in order to improve them if needed.
+
+## 3. Translating
+
+To know what to translate from, you can get the English example file for reference. You can get this file by again opening the [Oyasumi Language Template Downloader](https://raphiiko.github.io/Oyasumi/i18n_template_download.html) and clicking `Download English example`. 
+
+![image](https://user-images.githubusercontent.com/111654848/232849632-79dfeeba-4589-4898-bc8e-bf19d0a87982.png)
+
+Structurally, this file will be identical to the template you downloaded in step 2a or 2b. The English example file is used as a baseline, and is always up to date with the latest translations. It therefore never has any missing translations, and can be used as a reference to translate from. Additionally, any missing keys for non-English languages will fall back on the English translation if needed.
+
+## 4. Testing your translations
+
+Now that you have added your translations, you're going to want to test them. To do this, save the JSON file for your language somewhere and open Oyasumi.
+
+Next, in Oyasumi, go to `Settings` -> `Advanced` -> `Load translation file`, and click the `Load File` button. If you select the JSON file you saved, Oyasumi will attempt to load it. 
+
+![image](https://user-images.githubusercontent.com/111654848/232851440-92efcdff-9b1c-45e6-8c1c-994e517ad339.png)
+
+Now, if your translations don't load at all, there is likely something wrong with the formatting. In this case, paste the contents of your language file into a JSON parser like [https://jsonformatter.org/json-parser](https://jsonformatter.org/json-parser), and see if you can find the error.
+If this is something you get stuck on, feel free to contact me on Discord/Twitter or in a GitHub issue and I'll help you out!
+
+Assuming your translations load fine, you can start checking them. See if there are any parts you might have missed, if all text flows correctly, if all the line breaks are in the right places and if you updated any links that they are still working. Basically just check if everything is formatted correctly. If you find any errors, you can just go back to update your translations and load the file again!
+
+## 5. Submit your new translations
+
+If you've made it this far, thank you so much! It is time to submit your translations. There are several ways to do this. 
+
+- If you're familiar with Git(Hub), you can submit your translations by making a [Pull Request](https://github.com/Raphiiko/Oyasumi/compare). 
+- You can [submit an issue](https://github.com/Raphiiko/Oyasumi/issues) right here on GitHub and include the file.
+- You can contact me on Discord. You can either do so in the [Discord Server](https://discord.gg/7MqdPJhYxC), or you can DM me at **Raphii#0001**.
+- Send me the file [by email](mailto:iam@raphii.co). 
+
+If you are a first time contributor, please let me know:
+1. What name you want to be credited as
+2. Your Twitter handle, if you have a Twitter account (for giving credit)
+3. Your GitHub username/email, if you have a GitHub account (for giving credit / to add as a co-author to any git commits)
+
+## Final Words
+I can't give anything but my thanks to the people who choose to spend their time on this project. Thanks to this fantastic bunch of volunteers (hopefully soon including you!), more people are able to make use of Oyasumi than would otherwise have been possible. I am incredibly grateful for that, and I hope this will keep improving more and more as time goes on. 
+
+If you're willing and looking to help us out, I very much hope to hear from you soon!
+
+
+
