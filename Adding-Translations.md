@@ -12,7 +12,7 @@ If you have this set up, you can move on to one of the two next steps, depending
 
 ## 2a. I want to add support for a new language
 
-Open the [Oyasumi Language Template Downloader](https://raphiiko.github.io/Oyasumi/i18n_template_download.html), and under **Option B*, click `Download fresh template`.
+Open the [Oyasumi Language Template Downloader](https://raphiiko.github.io/Oyasumi/i18n_template_download.html), and under **Option B**, click `Download fresh template`.
 
 ![image](https://user-images.githubusercontent.com/111654848/232847404-d99d32bf-a562-49d2-870f-d00f01bf4f54.png)
  
@@ -20,7 +20,7 @@ This will give you a fresh template file to work with. If you open it up, you ca
 
 ## 2b. I want to add missing translations and/or improve existing translations
 
-Open the [Oyasumi Language Template Downloader](https://raphiiko.github.io/Oyasumi/i18n_template_download.html), and under **Option A*, choose the language you want to contribute to, and click `Dwonload template`.
+Open the [Oyasumi Language Template Downloader](https://raphiiko.github.io/Oyasumi/i18n_template_download.html), and under **Option A**, choose the language you want to contribute to, and click `Download template`.
 
 ![image](https://user-images.githubusercontent.com/111654848/232848045-93d307f8-c20a-490d-9d10-c25cf9052bed.png)
  
