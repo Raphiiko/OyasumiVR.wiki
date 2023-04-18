@@ -1,6 +1,6 @@
 In order to allow as many people as possible to use Oyasumi, it supports multiple languages out of the box. Most of the languages that are supported are community contributions by volunteers. While we try our best together to keep the translations up to date for every language, they sometimes get out of date as Oyasumi gets developed further, resulting in missing translations. 
 
-If you are interested in helping out, either by contributing missing translations, improving our current translations, or even adding support for an entirely new language, you're in the right place! Any and all help is very much appreciated. The more languages Oyasumi can support, the bigger the chance that more people from various places world wide can use it. My personal goal for Oyasumi, is for it to help as many people as possible. 
+If you are interested in helping out, either by contributing missing translations, improving our current translations, or even adding support for an entirely new language, you're in the right place! Any and all help is very much appreciated. The more languages Oyasumi can support, the bigger the chance that more people from various places world wide can use it. My personal goal for Oyasumi has been for it to help as many people as possible. Below you can read how the process of contributing works:
 
 ## 1. How to get started
 
