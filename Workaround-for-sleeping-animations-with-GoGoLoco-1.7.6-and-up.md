@@ -103,7 +103,7 @@ To fix this you have two options:
 
 ### Option A (Easy): Use Oyasumi's VRCFury installation prefabs for GoGo Loco 
 
-This is the easiest method. Grab our custom installation prefabs that include the temporary fix. You can find them [here]().
+This is the easiest method. Grab our custom installation prefabs that include the temporary fix. You can find them [here](https://github.com/Raphiiko/Oyasumi/raw/develop/unity/GoGoLoco%20VRCFury%20Installation%20Prefabs%20(Oyasumi%20Fix).unitypackage).
 
 You use them exactly like you would use the default installation prefabs that come with VRCFury. 
 
