@@ -3,7 +3,7 @@ For the moment, in order to get GoGo Loco 1.7.6 and up to work with Oyasumi, som
 - [When using VRCFury's installation prefab for GoGo Loco](https://github.com/Raphiiko/Oyasumi/wiki/Workaround-for-sleeping-animations-with-GoGoLoco-1.7.6-and-up#when-using-vrcfurys-installation-prefab-for-gogo-loco)
 - [Fixing GoGo Loco's sleep mode](https://github.com/Raphiiko/Oyasumi/wiki/Workaround-for-sleeping-animations-with-GoGoLoco-1.7.6-and-up#fixing-gogo-locos-sleep-mode)
 
-## When using VRCFury's installation prefab for GoGo Loco
+# When using VRCFury's installation prefab for GoGo Loco
 
 If you use VRCFury to install GoGo Loco onto your avatar, you'll find that Oyasumi might still not be able to control your animations. I hope that once this gets fixed on VRCFury's side, this will no longer be necessary. 
 
@@ -55,7 +55,7 @@ You're done, you can upload your avatar now!
 </tr>
 </table>
 
-## Fixing GoGo Loco's sleep mode
+# Fixing GoGo Loco's sleep mode
 
 Currently, the sleep mode in GoGo Loco 1.7.6+ is broken. This will be fixed in 1.7.9, but until that releases, the following workaround is required.
  Here's how you can fix it:
