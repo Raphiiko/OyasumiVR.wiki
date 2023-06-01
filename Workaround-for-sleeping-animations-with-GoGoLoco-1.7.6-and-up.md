@@ -1,4 +1,4 @@
-For the moment, in order to get GoGo Loco 1.7.6 and up to work with Oyasumi, some extra steps have to be taken. Here you will find how
+For the moment, in order to get GoGo Loco 1.7.6 and up to work with Oyasumi, some extra steps have to be taken.
 
 ## Modifying GoGo Loco
 
