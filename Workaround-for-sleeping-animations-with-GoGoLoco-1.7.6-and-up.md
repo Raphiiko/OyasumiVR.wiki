@@ -1,7 +1,7 @@
 For the moment, in order to get GoGo Loco 1.7.6 and up to work with Oyasumi, some extra steps have to be taken:
 
 - [When using VRCFury's installation prefab for GoGo Loco](https://github.com/Raphiiko/Oyasumi/wiki/Workaround-for-sleeping-animations-with-GoGoLoco-1.7.6-and-up#when-using-vrcfurys-installation-prefab-for-gogo-loco)
-- [Fixing GoGo Loco's sleep mode](https://github.com/Raphiiko/Oyasumi/wiki/Workaround-for-sleeping-animations-with-GoGoLoco-1.7.6-and-up#modifying-gogo-loco)
+- [Fixing GoGo Loco's sleep mode](https://github.com/Raphiiko/Oyasumi/wiki/Workaround-for-sleeping-animations-with-GoGoLoco-1.7.6-and-up#fixing-gogo-locos-sleep-mode)
 
 ## When using VRCFury's installation prefab for GoGo Loco
 
