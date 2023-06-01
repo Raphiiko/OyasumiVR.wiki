@@ -55,8 +55,9 @@ You're done, you can upload your avatar now!
 
 # Fixing GoGo Loco's sleep mode
 
-Currently, the sleep mode in GoGo Loco 1.7.6+ is broken. This will be fixed in 1.7.9, but until that releases, the following workaround is required.
- Here's how you can fix it:
+Currently, the sleep mode in GoGo Loco 1.7.6+ is broken. This will be fixed in GoGo Loco 1.7.9, but until that releases, the following workaround is required. 
+
+Here's how you can fix it:
 
 <table>
 
