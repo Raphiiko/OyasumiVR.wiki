@@ -1,6 +1,61 @@
-For the moment, in order to get GoGo Loco 1.7.6 and up to work with Oyasumi, some extra steps have to be taken.
+For the moment, in order to get GoGo Loco 1.7.6 and up to work with Oyasumi, some extra steps have to be taken:
 
-## Modifying GoGo Loco
+- [When using VRCFury's installation prefab for GoGo Loco]()
+- [Fixing GoGo Loco's sleep mode](https://github.com/Raphiiko/Oyasumi/wiki/Workaround-for-sleeping-animations-with-GoGoLoco-1.7.6-and-up#modifying-gogo-loco)
+
+## When using VRCFury's installation prefab for GoGo Loco
+
+If you use VRCFury to install GoGo Loco onto your avatar, you'll find that Oyasumi might still not be able to control your animations. I hope that once this gets fixed on VRCFury's side, this will no longer be necessary. 
+
+To fix this you have two options:
+
+### Option A (Easy): Use Oyasumi's VRCFury installation prefabs for GoGo Loco 
+
+This is the easiest method. Grab our custom installation prefabs that include the temporary fix. You can find them [here](https://github.com/Raphiiko/Oyasumi/raw/develop/unity/GoGoLoco%20VRCFury%20Installation%20Prefabs%20(Oyasumi%20Fix).unitypackage).
+
+You use them exactly like you would use the default installation prefabs that come with VRCFury. 
+
+### Option B (Medium): Modify your existing GoGo Loco installation prefabs that you already have.
+<table>
+
+<tr>
+<td>
+
+Unpack the GoGoLoco installer prefab on your avatar by right clicking it and choosing `Unpack Prefab Completely`.
+
+</td>
+<td>
+<img src="https://github.com/Raphiiko/Oyasumi/assets/111654848/99c95a7a-e8f9-4e53-b341-a0cc5d14732e" width="500" />
+</td>
+</tr>
+
+<tr>
+<td>
+
+Next, with the installation game prefab (that is now unpacked) selected:
+
+1. Scroll down to the VRCFury component
+2. Under `Global Parameters`, add a new parameter
+3. Name it `VRCEmote`
+
+</td>
+<td>
+<img src="https://github.com/Raphiiko/Oyasumi/assets/111654848/c8b3f8fd-4585-453c-ae77-96f395ddda5f" width="500" />
+</td>
+</tr>
+
+<tr>
+<td>
+
+You're done, you can upload your avatar now!
+
+</td>
+<td>
+</td>
+</tr>
+</table>
+
+## Fixing GoGo Loco's sleep mode
 
 Currently, the sleep mode in GoGo Loco 1.7.6+ is broken. This will be fixed in 1.7.9, but until that releases, the following workaround is required.
  Here's how you can fix it:
@@ -93,58 +148,6 @@ You're done modifying GoGo Loco!
 </td>
 </tr>
 
-</table>
-
-## For VRCFury users
-
-If you use VRCFury to install GoGo Loco onto your avatar, you'll find that Oyasumi might still not be able to control your animations. I hope that once this gets fixed on VRCFury's side, this will no longer be necessary. 
-
-To fix this you have two options:
-
-### Option A (Easy): Use Oyasumi's VRCFury installation prefabs for GoGo Loco 
-
-This is the easiest method. Grab our custom installation prefabs that include the temporary fix. You can find them [here](https://github.com/Raphiiko/Oyasumi/raw/develop/unity/GoGoLoco%20VRCFury%20Installation%20Prefabs%20(Oyasumi%20Fix).unitypackage).
-
-You use them exactly like you would use the default installation prefabs that come with VRCFury. 
-
-### Option B (Medium): Modify your existing GoGo Loco installation prefabs that you already have.
-<table>
-
-<tr>
-<td>
-
-Unpack the GoGoLoco installer prefab on your avatar by right clicking it and choosing `Unpack Prefab Completely`.
-
-</td>
-<td>
-<img src="https://github.com/Raphiiko/Oyasumi/assets/111654848/99c95a7a-e8f9-4e53-b341-a0cc5d14732e" width="500" />
-</td>
-</tr>
-
-<tr>
-<td>
-
-Next, with the installation game prefab (that is now unpacked) selected:
-
-1. Scroll down to the VRCFury component
-2. Under `Global Parameters`, add a new parameter
-3. Name it `VRCEmote`
-
-</td>
-<td>
-<img src="https://github.com/Raphiiko/Oyasumi/assets/111654848/c8b3f8fd-4585-453c-ae77-96f395ddda5f" width="500" />
-</td>
-</tr>
-
-<tr>
-<td>
-
-You're done, you can upload your avatar now!
-
-</td>
-<td>
-</td>
-</tr>
 </table>
 
 
