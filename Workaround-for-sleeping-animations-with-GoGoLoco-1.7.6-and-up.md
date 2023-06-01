@@ -5,9 +5,7 @@ For the moment, in order to get GoGo Loco 1.7.6 and up to work with Oyasumi, som
 
 # When using VRCFury's installation prefab for GoGo Loco
 
-If you use VRCFury to install GoGo Loco onto your avatar, you'll find that Oyasumi might still not be able to control your animations. I hope that once this gets fixed on VRCFury's side, this will no longer be necessary. 
-
-To fix this you have two options:
+If you use VRCFury to install GoGo Loco onto your avatar, you'll find that Oyasumi is currently not able to control your animations. This is currently being fixed in VRCFury. Before this happens you have two options to fix this:
 
 ### Option A (Easy): Use Oyasumi's VRCFury installation prefabs for GoGo Loco 
 
