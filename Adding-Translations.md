@@ -53,7 +53,7 @@ If you've made it this far, thank you so much! It is time to submit your transla
 
 - If you're familiar with Git(Hub), you can submit your translations by making a [Pull Request](https://github.com/Raphiiko/Oyasumi/compare). 
 - You can [submit an issue](https://github.com/Raphiiko/Oyasumi/issues) right here on GitHub and include the file.
-- You can contact me on Discord. You can either do so in the [Discord Server](https://discord.gg/7MqdPJhYxC), or you can DM me at **Raphii#0001**.
+- You can contact me on Discord. You can either do so in the [Discord Server](https://discord.gg/7MqdPJhYxC), or you can DM me at **@raphiiko**.
 - Send me the file [by email](mailto:iam@raphii.co). 
 
 If you are a first time contributor, please let me know:
