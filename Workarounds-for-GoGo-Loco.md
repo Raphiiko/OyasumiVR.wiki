@@ -1,4 +1,4 @@
-In order to get Oyasumi working with GoGo Loco, you might temporarily have to take some additional steps: 
+In order to get Oyasumi working with GoGo Loco, you might temporarily have to take some additional step(s): 
 
 - [When using VRCFury's installation prefab for GoGo Loco](https://github.com/Raphiiko/OyasumiVR/wiki/Workarounds-for-GoGo-Loco)
 
