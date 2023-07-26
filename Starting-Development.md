@@ -100,11 +100,11 @@ Runs Oyasumi in 'dev' mode.
 <br><br>
 This has the following effects:
 <ul>
-<li>Ports for gRPC and gRPC-Web on the core and overlay sidecar will be set to their <a href="">development ports</a></li>
-<li>he port for the HTTP server on the core will be set to its <a href="">development port</a></li>
+<li>Ports for gRPC and gRPC-Web on the core and overlay sidecar will be set to their <a href="https://github.com/Raphiiko/OyasumiVR/wiki/Starting-Development#development-ports">development ports</a></li>
+<li>he port for the HTTP server on the core will be set to its <a href="https://github.com/Raphiiko/OyasumiVR/wiki/Starting-Development#development-ports">development port</a></li>
 <li>OyasumiVR will not attempt to launch the overlay sidecar, or the overlay sidecar ui. You are expected to run these yourself separately.</li>
 </ul>
-<b>This script is useful when you are working on the overlay sidecar, or the overlay UI. For more information, check out <a href="">Running in development mode</a>.</b>
+<b>This script is useful when you are working on the overlay sidecar, or the overlay UI. For more information, check out <a href="https://github.com/Raphiiko/OyasumiVR/wiki/Starting-Development#running-in-development-mode">Running in development mode</a>.</b>
 </td>
 </tr>
 
