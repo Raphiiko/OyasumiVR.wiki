@@ -35,7 +35,7 @@ Now that you've got all the prerequisites installed, we can start by setting up 
 3. Run the initialization script with `npm run init`. This will install all required npm packages for both the main UI and the overlay UI, and move the necessary files into places where they need to go.
 4. Now run `npm run build:pre`. 
 
-Now you're all set up! From here on, you can run `npm run start` or `npm run dev` to start OyasumiVR. Check out the [NPM Scripts](#npm-scripts) section for the difference between these two.
+Now you're all set up! From here on, you can run `npm run start` or `npm run dev` to start OyasumiVR. Check out the [NPM Scripts](#npm-scripts) section for the difference between these two, as well as ["Running in development mode"](https://github.com/Raphiiko/OyasumiVR/wiki/Starting-Development#running-in-development-mode) for more information.
 
 ## Modules & Structure
 
