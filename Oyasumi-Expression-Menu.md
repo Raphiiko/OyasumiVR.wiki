@@ -1,3 +1,5 @@
+**Note: The expression menu is no longer officially being supported. While OSC control will remain, the built-in SteamVR overlay will be the recommended way for running these actions from VR going forward.**
+
 Some Oyasumi features can be controlled over OSC. Because of this, it is possible to control these features from the expression menu on your avatar.
 A premade asset was made that you can use to add this functionality to your avatar. This page will go over how to install this on your avatar.
 
