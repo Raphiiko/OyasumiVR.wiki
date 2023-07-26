@@ -1,8 +1,6 @@
 Some Oyasumi features can be controlled over OSC. 
 This page goes over the exact specification of how Oyasumi can be controlled this way.
 
-For an easy to use, premade package that uses this through an expression menu on your avatar, please check out the page on the [Oyasumi Expression Menu](https://github.com/Raphiiko/Oyasumi/wiki/Oyasumi-Expression-Menu).
-
 ### Toggles
 
 There are are a few toggles that can be controlled over OSC. All of them expect a single boolean value. Any OSC message that would not change the value from its current state is ignored.
