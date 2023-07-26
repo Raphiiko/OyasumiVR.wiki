@@ -166,7 +166,7 @@ Sets a new version number in all relevant files.
 
 </table>
 
-## Overlay UI: NPM Scripts
+### Overlay UI: NPM Scripts
 
 The overlay ui in `/src-overlay-ui` comes with its own set of npm scripts:
 
@@ -195,5 +195,56 @@ For this reason, you can run the project in development mode. Running in develop
 2. Open a secondary terminal, and start the overlay UI in development mode: `npm run start:overlay-ui`.
 3. Open a third terminal, and start the overlay sidecar: `npm run start:overlay`<br>**or alternatively: open `src-overlay-sidecar` in your favourite .NET IDE, like Rider, Visual Studio, or VS Code, and run it from there!**
 
+If in step 3 you choose to run the overlay sidecar in your IDE, instead of using the npm script, make sure to pass `dev` as the first argument to ensure it runs in development mode.
+
+_Note that the elevated sidecar does not currently contain a development mode, and its ports are always randomly allocated._
+
 ## Development Ports
 
+In production, most of the ports that OyasumiVR uses are randomly allocated, to prevent running into already bound ports. During development however, there are extra ports for development purposes, as well as defaults when running the project in development mode. Here you will find a reference of them.
+
+<table>
+
+<tr>
+<th>Port Number</th>
+<th>Description</th>
+<th>Notes</th>
+</tr>
+
+<tr>
+<td><code>4200</code></td>
+<td>The port Angular serves the main UI on when running the project through `npm run start` or `npm run dev`.</td>
+<td></td>
+</tr>
+
+<tr>
+<td><code>5173</code></td>
+<td>The port SvelteKit serves the overlay UI on when running it standalone with `npm run start:overlay-ui`.</td>
+<td></td>
+</tr>
+
+<tr>
+<td><code>5174</code></td>
+<td>The <b>gRPC port</b> for the overlay sidecar</td>
+<td>Only bound when running in development mode. Otherwise randomly allocated.</td>
+</tr>
+
+<tr>
+<td><code>5175</code></td>
+<td>The <b>gRPC-Web</b> port for the overlay sidecar</td>
+<td>Only bound when running in development mode. Otherwise randomly allocated.</td>
+</tr>
+
+<tr>
+<td><code>5176</code></td>
+<td>The <b>gRPC</b> port for the core module</td>
+<td>Only bound when running in development mode. Otherwise randomly allocated.</td>
+</tr>
+
+<tr>
+<td><code>5177</code></td>
+<td>The <b>HTTP</b> port for the core module</td>
+<td>Only bound when running in development mode. Otherwise randomly allocated.</td>
+</tr>
+
+</table>
