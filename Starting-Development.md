@@ -187,7 +187,7 @@ Runs the Overlay UI in development mode.
 
 ## Running in development mode
 
-Running in development mode (using `npm run dev`) is useful when working on the sidecars. By default when you run OyasumiVR in release mode (using `npm run start`), the overlay sidecar is not rebuilt, and instead OyasumiVR launches the most recently built version by itself. This is not great when you're trying to work on the sidecar.
+Running in development mode (using `npm run dev`) is useful when working on the sidecars. By default when you run OyasumiVR in release mode (using `npm run start`), the overlay sidecar is not rebuilt, and instead OyasumiVR launches the most recently built version by itself. Additionally, all ports that are bound are randomlyu allocated. This is not great when you're trying to work on the sidecar, or debug any of the HTTP/gRPC endpoints.
 
 For this reason, you can run the project in development mode. Running in development mode however, requires you to run the overlay sidecar and its UI by yourself. This goes as follows:
 
