@@ -30,9 +30,9 @@ Install the [.NET 7 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)
 ### Initializing the project
 Now that you've got all the prerequisites installed, we can start by setting up the project:
 
-1. Check out Oyasumi somewhyere on your machine: `git clone https://github.com/Raphiiko/OyasumiVR.git`
+1. Check out Oyasumi somewhere on your machine: `git clone https://github.com/Raphiiko/OyasumiVR.git`
 2. Change into the new project directory: `cd OyasumiVR`
-3. Run the initialization script with `npm run init`. This will install all required npm packages for both the main UI and the overlay UI, and move the necessary files into places where they need to go.
+3. Run the initialisation script with `npm run init`. This will install all required NPM packages for both the main UI and the overlay UI, and move the necessary files into places where they need to go.
 4. Now run `npm run build:pre`. 
 
 Now you're all set up! From here on, you can run `npm run start` or `npm run dev` to start OyasumiVR. Check out the [NPM Scripts](#npm-scripts) section for the difference between these two, as well as ["Running in development mode"](https://github.com/Raphiiko/OyasumiVR/wiki/Starting-Development#running-in-development-mode) for more information.
@@ -54,7 +54,7 @@ This folder contains the .NET project that is OyasumiVR's SteamVR overlay. It is
 This folder contains the SvelteKit project that renders the UI for OyasumiVR's SteamVR overlay. It is used by the overlay sidecar for rendering most of the UI elements you see.
 
 **Elevated Sidecar** (`/src-elevated-sidecar`)<br>
-This folder contains the Rust code for OyasumiVR's elevated sidecar module. The elevated sidecar is an auxillary process that is launched with administrative permissions. It is used by OyasumiVR to be able to control some things that require this level of permissions (such as GPU power limits through NVML), without requiring elevated permissions itself. The reason it exists is because if the main process would be run with elevation, the main window would not be interactable when using it through many popular overlays like [XSOverlay)(https://store.steampowered.com/app/1173510/XSOverlay/).
+This folder contains the Rust code for OyasumiVR's elevated sidecar module. The elevated sidecar is an auxiliary process that is launched with administrative permissions. It is used by OyasumiVR to be able to control some things that require this level of permissions (such as GPU power limits through NVML), without requiring elevated permissions itself. The reason it exists is because if the main process would be run with elevation, the main window would not be interactable when using it through many popular overlays like [XSOverlay)(https://store.steampowered.com/app/1173510/XSOverlay/).
 
 **Rust Shared Library** (`/src-shared-rust`)<br>
 This folder contains any Rust code that is shared between both the elevated sidecar, and the core. 
@@ -102,7 +102,7 @@ This has the following effects:
 <ul>
 <li>Ports for gRPC and gRPC-Web on the core and overlay sidecar will be set to their <a href="https://github.com/Raphiiko/OyasumiVR/wiki/Starting-Development#development-ports">development ports</a></li>
 <li>he port for the HTTP server on the core will be set to its <a href="https://github.com/Raphiiko/OyasumiVR/wiki/Starting-Development#development-ports">development port</a></li>
-<li>OyasumiVR will not attempt to launch the overlay sidecar, or the overlay sidecar ui. You are expected to run these yourself separately.</li>
+<li>OyasumiVR will not attempt to launch the overlay sidecar, or the overlay sidecar UI. You are expected to run these yourself separately.</li>
 </ul>
 <b>This script is useful when you are working on the overlay sidecar, or the overlay UI. For more information, check out <a href="https://github.com/Raphiiko/OyasumiVR/wiki/Starting-Development#running-in-development-mode">Running in development mode</a>.</b>
 </td>
@@ -125,7 +125,7 @@ Removes most of the build artifacts scattered throughout the project folder, all
 <tr>
 <td><code>build</code> or <code>build:core</code></td>
 <td>
-Builds OyasumiVR in its entirity, including an installer bundle. Do note that this can take quite a while.
+Builds OyasumiVR in its entirety, including an installer bundle. Do note that this can take quite a while.
 </td>
 </tr>
 
@@ -187,7 +187,7 @@ Runs the Overlay UI in development mode.
 
 ## Running in development mode
 
-Running in development mode (using `npm run dev`) is useful when working on the sidecars. By default when you run OyasumiVR in release mode (using `npm run start`), the overlay sidecar is not rebuilt, and instead OyasumiVR launches the most recently built version by itself. Additionally, all ports that are bound are randomlyu allocated. This is not great when you're trying to work on the sidecar, or debug any of the HTTP/gRPC endpoints.
+Running in development mode (using `npm run dev`) is useful when working on the sidecars. By default when you run OyasumiVR in release mode (using `npm run start`), the overlay sidecar is not rebuilt, and instead OyasumiVR launches the most recently built version by itself. Additionally, all ports that are bound are randomly allocated. This is not great when you're trying to work on the sidecar, or debug any of the HTTP/gRPC endpoints.
 
 For this reason, you can run the project in development mode. Running in development mode however, requires you to run the overlay sidecar and its UI by yourself. This goes as follows:
 
