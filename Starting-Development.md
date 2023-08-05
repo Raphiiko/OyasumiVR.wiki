@@ -164,6 +164,16 @@ Sets a new version number in all relevant files.
 </td>
 </tr>
 
+<tr>
+<td><code>set-flavour &lt;DEV|STANDALONE|STEAM&gt;</code></td>
+<td>
+Sets the flavour to build and/or run, meant for making builds that require slightly different functionality.<br>
+<code>DEV</code>: The default. Every development build has this flavour set.
+<code>STANDALONE</code> For release builds distributed through GitHub, Gumroad and Booth.
+<code>STEAM</code> For release builds distributed through Steam.
+</td>
+</tr>
+
 </table>
 
 ### Overlay UI: NPM Scripts
