@@ -1,10 +1,10 @@
-In order to allow as many people as possible to use Oyasumi, it supports multiple languages out of the box. Most of the languages that are supported are community contributions by volunteers. While we try our best together to keep the translations up to date for every language, they sometimes get out of date as Oyasumi gets developed further, resulting in missing translations. 
+In order to allow as many people as possible to use OyasumiVR, it supports multiple languages out of the box. Most of the languages that are supported are community contributions by volunteers. While we try our best together to keep the translations up to date for every language, they sometimes get out of date as OyasumiVR gets developed further, resulting in missing translations. 
 
-If you are interested in helping out, either by contributing missing translations, improving our current translations, or even adding support for an entirely new language, you're in the right place! Any and all help is very much appreciated. The more languages Oyasumi can support, the bigger the chance that more people from various places world wide can use it. My personal goal for Oyasumi has been for it to help as many people as possible. Below you can read how the process of contributing works:
+If you are interested in helping out, either by contributing missing translations, improving our current translations, or even adding support for an entirely new language, you're in the right place! Any and all help is very much appreciated. The more languages OyasumiVR can support, the bigger the chance that more people from various places world wide can use it. My personal goal for OyasumiVR has been for it to help as many people as possible. Below you can read how the process of contributing works:
 
 ## 1. How to get started
 
-First of all, regardless of what you want to do, you're going to have to start by installing the latest [development build](https://github.com/Raphiiko/Oyasumi/releases/tag/oyasumi-vDEV) of Oyasumi. If you already have the release build installed, you can just install this development build right over it.
+First of all, regardless of what you want to do, you're going to have to start by installing the latest [development build](https://github.com/Raphiiko/OyasumiVR/releases/tag/Oyasumi-vDEV) of OyasumiVR. If you already have the release build installed, you can just install this development build right over it.
 
 The development build contains all the latest changes, so by using this build you can be sure you're working with the most up to date language files.
 
@@ -12,7 +12,7 @@ If you have this set up, you can move on to one of the two next steps, depending
 
 ## 2a. I want to add support for a new language
 
-Open the [Oyasumi Language Template Downloader](https://raphiiko.github.io/OyasumiVR/i18n_template_download.html), and under **Option B**, click `Download fresh template`.
+Open the [OyasumiVR Language Template Downloader](https://raphiiko.github.io/OyasumiVR/i18n_template_download.html), and under **Option B**, click `Download fresh template`.
 
 ![image](https://user-images.githubusercontent.com/111654848/232847404-d99d32bf-a562-49d2-870f-d00f01bf4f54.png)
  
@@ -20,7 +20,7 @@ This will give you a fresh template file to work with. If you open it up, you ca
 
 ## 2b. I want to add missing translations and/or improve existing translations
 
-Open the [Oyasumi Language Template Downloader](https://raphiiko.github.io/Oyasumi/i18n_template_download.html), and under **Option A**, choose the language you want to contribute to, and click `Download template`.
+Open the [OyasumiVR Language Template Downloader](https://raphiiko.github.io/OyasumiVR/i18n_template_download.html), and under **Option A**, choose the language you want to contribute to, and click `Download template`.
 
 ![image](https://user-images.githubusercontent.com/111654848/232848045-93d307f8-c20a-490d-9d10-c25cf9052bed.png)
  
@@ -28,7 +28,7 @@ This will give you the language file with all current translations for the langu
 
 ## 3. Translating
 
-To know what to translate from, you can get the English example file for reference. You can get this file by again opening the [Oyasumi Language Template Downloader](https://raphiiko.github.io/Oyasumi/i18n_template_download.html) and clicking `Download English example`. 
+To know what to translate from, you can get the English example file for reference. You can get this file by again opening the [OyasumiVR Language Template Downloader](https://raphiiko.github.io/OyasumiVR/i18n_template_download.html) and clicking `Download English example`. 
 
 ![image](https://user-images.githubusercontent.com/111654848/232849632-79dfeeba-4589-4898-bc8e-bf19d0a87982.png)
 
@@ -36,9 +36,9 @@ Structurally, this file will be identical to the template you downloaded in step
 
 ## 4. Testing your translations
 
-Now that you have added your translations, you're going to want to test them. To do this, save the JSON file for your language somewhere and open Oyasumi.
+Now that you have added your translations, you're going to want to test them. To do this, save the JSON file for your language somewhere and open OyasumiVR.
 
-Next, in Oyasumi, go to `Settings` -> `Advanced` -> `Load translation file`, and click the `Load File` button. If you select the JSON file you saved, Oyasumi will attempt to load it. 
+Next, in OyasumiVR, go to `Settings` -> `Advanced` -> `Load translation file`, and click the `Load File` button. If you select the JSON file you saved, OyasumiVR will attempt to load it. 
 
 ![image](https://user-images.githubusercontent.com/111654848/232851440-92efcdff-9b1c-45e6-8c1c-994e517ad339.png)
 
@@ -51,8 +51,8 @@ Assuming your translations load fine, you can start checking them. See if there 
 
 If you've made it this far, thank you so much! It is time to submit your translations. There are several ways to do this. 
 
-- If you're familiar with Git(Hub), you can submit your translations by making a [Pull Request](https://github.com/Raphiiko/Oyasumi/compare). 
-- You can [submit an issue](https://github.com/Raphiiko/Oyasumi/issues) right here on GitHub and include the file.
+- If you're familiar with Git(Hub), you can submit your translations by making a [Pull Request](https://github.com/Raphiiko/OyasumiVR/compare). 
+- You can [submit an issue](https://github.com/Raphiiko/OyasumiVR/issues) right here on GitHub and include the file.
 - You can contact me on Discord. You can either do so in the [Discord Server](https://discord.gg/7MqdPJhYxC), or you can DM me at **@raphiiko**.
 - Send me the file [by email](mailto:iam@raphii.co). 
 
@@ -62,9 +62,6 @@ If you are a first time contributor, please let me know:
 3. Your GitHub username/email, if you have a GitHub account (for giving credit / to add as a co-author to any git commits)
 
 ## Final Words
-I can't give anything but my thanks to the people who choose to spend their time on this project. Thanks to this fantastic bunch of volunteers (hopefully soon including you!), more people are able to make use of Oyasumi than would otherwise have been possible. I am incredibly grateful for that, and I hope this will keep improving more and more as time goes on. 
+I can't give anything but my thanks to the people who choose to spend their time on this project. Thanks to this fantastic bunch of volunteers (hopefully soon including you!), more people are able to make use of OyasumiVR than would otherwise have been possible. I am incredibly grateful for that, and I hope this will keep improving more and more as time goes on. 
 
 If you're willing and looking to help us out, I very much hope to hear from you soon!
-
-
-
