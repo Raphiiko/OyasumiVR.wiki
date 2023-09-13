@@ -4,7 +4,7 @@ If you are interested in helping out, either by contributing missing translation
 
 ## 1. How to get started
 
-First of all, regardless of what you want to do, you're going to have to start by installing the latest [development build](https://github.com/Raphiiko/OyasumiVR/releases/tag/oyasumi-vDEV) of OyasumiVR. If you already have the release build installed, you can just install this development build right over it.
+First of all, regardless of what you want to do, you're going to have to start by installing the latest [development build](https://github.com/Raphiiko/OyasumiVR/releases/tag/oyasumi-vDEV) of OyasumiVR. If you already have the standalone release build installed, you can just install this development build right over it.
 
 The development build contains all the latest changes, so by using this build you can be sure you're working with the most up to date language files.
 
