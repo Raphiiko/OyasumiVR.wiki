@@ -51,7 +51,7 @@ In some translations you'll come across some line breaks. They'll appear in two 
 
 They are used to make sure the formatting looks alright in OyasumiVR's UI. When you see them, make sure to pay attention to how the text flows when you are testing your translation. In your translation, they might have to appear in a different location, or can be removed entirely, depending on how it looks. 
 
-Not every translation key supports either line break type, or line breaks at all. If the English source translation uses a HTML line break, you're better off using HTML line breaks in your translation too. The same goes for standard line breaks. If the key you're translating does not support line breaks at all, but you'd like to use line breaks in your translation, shoot a message on Discord so we can add support for it!
+Not every translation key supports either line break type, or line breaks at all. If the English source translation uses a HTML line break, you're better off using HTML line breaks in your translation too. The same goes for standard line breaks. If the key you're translating does not support line breaks at all but you'd like to use line breaks in your translation, shoot me a message on Discord so I can add support for it!
 
 #### Pluralisation
 In some cases, you might need to handle pluralisation. Often, in the case of many Asian languages, this can be ignored. Some languages, like English, do need some pluralisation (e.g. "1 second" vs "2 second**s**"). For other languages, like Russian, there can be even more pluralisation categories.
