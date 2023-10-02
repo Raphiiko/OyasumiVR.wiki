@@ -1,6 +1,6 @@
 If you're reading this, it's likely because you're running into issues with missing runtimes, specifically either the .NET Core runtime, or the ASP.NET Core runtime. OyasumiVR requires both in order to run some of its modules. Normally OyasumiVR should be able to install these runtimes for you automatically, but sometimes this might simply just not work.
 
-Don't worry, I'm here to help! Just read along this guide on some options of what you can try. If you're still getting stuck after this, please reach out on our [Discord](https://discord.gg/7MqdPJhYxC) or [Twitter](https://twitter.com/Raphiiko]! I'll be happy to help you out. 
+Don't worry, I'm here to help! Just read along this guide on some options of what you can try. If you're still getting stuck after this, please reach out on our [Discord](https://discord.gg/7MqdPJhYxC) or [Twitter](https://twitter.com/Raphiiko)! I'll be happy to help you out. 
 
 ## Reboot your PC
 
