@@ -39,9 +39,9 @@ If the runtimes are missing, OyasumiVR will prompt you to install them automatic
 
 If you're not on OyasumiVR's Steam release, I can recommend giving it a go. Steam will try to make sure the correct runtimes are installed before OyasumiVR is launched. 
 
-### 2. Install the required runtimes manually
+### 3. Install the required runtimes manually
 
-#### 2a. Install the ASP.NET Hosting bundle
+#### 3a. Install the ASP.NET Hosting bundle
 
 This installer includes both the .NET Core runtime and the ASP.NET Core runtime in one installer. This is your first best bet:
 
@@ -50,7 +50,7 @@ This installer includes both the .NET Core runtime and the ASP.NET Core runtime 
 3. Install the bundle.
 4. (Optionally) Restart your PC. You can try to start OyasumiVR first to see if the issue is already fixed, but if it's not, now is when you should try to reboot.
 
-#### 2b. Install the .NET Core and ASP.NET Core runtimes individually
+#### 3b. Install the .NET Core and ASP.NET Core runtimes individually
 
 Sometimes installing the hosting bundle does not succeed in getting you the exact versions you need. This can be caused by other versions of the runtimes already being installed. In this case you need to install the missing runtimes individually.
 
@@ -61,7 +61,7 @@ Sometimes installing the hosting bundle does not succeed in getting you the exac
 5. Install this downloaded runtime too.
 6. (Optionally) Restart your PC. You can try to start OyasumiVR first to see if the issue is already fixed, but if it's not, now is when you should try to reboot.
 
-### Last resort: Uninstall all .NET runtime versions
+### 4. Last resort: Uninstall all .NET runtime versions
 
 By now your runtimes should be installed properly, but just in case you still have issues, there's always the nuclear option: starting from a clean slate. By that I mean removing anything .NET runtime that's (already) installed on your machine, and installing just the ones you need. This is generally not recommended, as you might be removing runtimes that are needed by other software on your machine, that would then have to be reinstalled. If you go this route, remember this for if you run into missing runtimes with other software.
 
