@@ -76,7 +76,7 @@ Sometimes installing the hosting bundle does not succeed in getting you the exac
 
 ### 4. Last resort: Uninstall all .NET runtime versions
 
-By now your runtimes should be installed properly, but just in case you still have issues, there's always the nuclear option: starting from a clean slate. By that I mean removing anything .NET runtime that's (already) installed on your machine, and installing just the ones you need. This is generally not recommended, as you might be removing runtimes that are needed by other software on your machine, that would then have to be reinstalled. If you go this route, remember this for if you run into missing runtimes with other software.
+By now your runtimes should be installed properly, but just in case you still have issues, there's always the nuclear option: starting from a clean slate. By that I mean removing any .NET runtimes that are (already) installed on your machine, and installing just the ones you need. This is generally not recommended, as you might be removing runtimes that are needed by other software on your machine, that would then have to be reinstalled. If you go this route, remember this for if you run into missing runtimes with other software.
 
 1. Open "Add or Remove Programs" from your start menu.
 2. Search for "net" in the list of installed software
