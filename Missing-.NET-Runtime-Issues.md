@@ -46,20 +46,33 @@ If you're not on OyasumiVR's Steam release, I can recommend giving it a go. Stea
 This installer includes both the .NET Core runtime and the ASP.NET Core runtime in one installer. This is your first best bet:
 
 1. Navigate to Microsoft's download page for these runtimes: <https://dotnet.microsoft.com/en-us/download/dotnet/7.0>
-2. Download the ASP.NET Core Runtime "Hosting Bundle" for Windows. _(TODO: Insert screenshot)_
+2. Download the ASP.NET Core Runtime "Hosting Bundle" for Windows.
 3. Install the bundle.
 4. (Optionally) Restart your PC. You can try to start OyasumiVR first to see if the issue is already fixed, but if it's not, now is when you should try to reboot.
+
+<table>
+<tr>
+<td><img src="https://github.com/Raphiiko/OyasumiVR/assets/111654848/de873119-0c29-4030-a6b4-80a41712fb7e"/></td>
+</tr>
+</table>
 
 #### 3b. Install the .NET Core and ASP.NET Core runtimes individually
 
 Sometimes installing the hosting bundle does not succeed in getting you the exact versions you need. This can be caused by other versions of the runtimes already being installed. In this case you need to install the missing runtimes individually.
 
 1. Again, navigate to Microsoft's download page for these runtimes: <https://dotnet.microsoft.com/en-us/download/dotnet/7.0>
-2. Download the "x64" .NET Runtime for Windows. _(TODO: Insert screenshot)_
+2. Download the "x64" .NET Runtime for Windows.
 3. Install this downloaded runtime.
-4. Download the "x64" ASP.NET Core Runtime for Windows. _(TODO: Insert screenshot)_ 
+4. Download the "x64" ASP.NET Core Runtime for Windows.
 5. Install this downloaded runtime too.
 6. (Optionally) Restart your PC. You can try to start OyasumiVR first to see if the issue is already fixed, but if it's not, now is when you should try to reboot.
+
+<table>
+<tr>
+<td><img src="https://github.com/Raphiiko/OyasumiVR/assets/111654848/56662437-2619-4a66-b9ea-8ea21159f24c"/></td>
+<td><img src="https://github.com/Raphiiko/OyasumiVR/assets/111654848/683134f1-44b6-4c77-82af-3b60a027ced3"/></td>
+</tr>
+</table>
 
 ### 4. Last resort: Uninstall all .NET runtime versions
 
