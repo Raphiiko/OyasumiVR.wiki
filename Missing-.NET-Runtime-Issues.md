@@ -20,9 +20,9 @@ The prompt should now list all the installed .NET runtimes. The list should cont
 1. `Microsoft.NETCore.App 7.0.11 [C:\Some\Installation\Path]`
 2. `Microsoft.AspNetCore.App 7.0.11 [C:\Some\Installation\Path]`
 
-The versions there should match the versions that OyasumiVR asks for. As of right now this is 7.0.11, unless I forgot to update this page, sorry! OyasumiVR will tell you which versions it expects.
+The versions there should match the versions that OyasumiVR asks for. As of right now this is 7.0.11, unless I've forgotten to update this page! Regardless: OyasumiVR will tell you exactly which versions it expects.
 
-_TODO: Insert screenshot_
+![WindowsTerminal_6qMOjGk0Sv](https://github.com/Raphiiko/OyasumiVR/assets/111654848/78f1d631-75ac-433c-9349-f4b70ba77d05)
 
 If you do _not_ see these two in the list, it means these runtimes have not been installed properly and are not available, in which case please continue on with this guide for methods of fixing this. If they are in the list and this still occurs, please contact me on Discord/Twitter! 
 
