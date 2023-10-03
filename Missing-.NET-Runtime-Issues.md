@@ -35,7 +35,7 @@ If one does not work, move onto the next!
 If the runtimes are missing, OyasumiVR will prompt you to install them automatically. I assume you've already tried this, so like I mentioned before, give your PC a reboot after doing this if OyasumiVR does not see the newly installed runtimes yet.
 
 
-### 2. Use OyasumiVR's Steam release
+### 2. Try OyasumiVR's Steam release
 
 If you're not on OyasumiVR's Steam release, I can recommend giving it a go. Steam will try to make sure the correct runtimes are installed before OyasumiVR is launched. 
 
