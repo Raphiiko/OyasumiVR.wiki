@@ -69,7 +69,11 @@ Now that you have added your translations, you're going to want to test them. To
 
 Next, in OyasumiVR, go to `Settings` -> `Advanced` -> `Load translation file`, and click the `Load File` button. If you select the JSON file you saved, OyasumiVR will attempt to load it. 
 
-![image](https://user-images.githubusercontent.com/111654848/232851440-92efcdff-9b1c-45e6-8c1c-994e517ad339.png)
+<table align="center">
+<tr>
+<td><img src="https://github.com/Raphiiko/OyasumiVR/assets/111654848/0b757cef-690d-4009-83d6-2a5779f01e56" width="300"></td>
+</tr>
+</table>
 
 Now you can start checking your translations. See if there are any parts you might have missed, if all text flows correctly, if all the line breaks are in the right places and if you updated any links that they are still working. Basically just check if everything is formatted correctly. If you find any errors, you can just go back to update your translations and load the file again!
 
