@@ -21,7 +21,7 @@ Once you've started the new development build you've just installed, you can fin
 
 From here, how to proceed should be fairly self-explanatory: 
 - If you want to edit or add translations for an already supported language, select it from the dropdown. You can then choose to download the most recent version of those translations, or to open a file for that language which you've previously saved to continue where you left off.
-- If you want to add translations for a language that is not supported yet, enter the identifier and do the same thing!
+- If you want to add translations for a language that is not supported yet, enter the [two-letter ISO 639-1 identifier](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) and do the same thing!
 
 <table align="center">
 <tr>
