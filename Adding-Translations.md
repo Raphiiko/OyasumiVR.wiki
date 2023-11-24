@@ -37,6 +37,8 @@ You'll notice that the editor might already give you some suggestions for some t
 
 If there's a lot to translate, make sure to export plenty to ensure you don't lose any progress. You can always export, and open the file again later to continue where you left off.
 
+If in the time you're translating new changes to the translations are released, you can update your current translations by clicking the "update" button: This will download a new language file, and merge your local changes into it so you're all up-to-date again!
+
 ### Special tokens
 Some translations might contain special syntax or tokens to support certain features:
  - HTML Links (Anchor tags)
