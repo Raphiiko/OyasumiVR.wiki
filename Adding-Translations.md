@@ -8,31 +8,34 @@ First of all, regardless of what you want to do, you're going to have to start b
 
 The development build contains all the latest changes, so by using this build you can be sure you're working with the most up to date language files.
 
-If you have this set up, you can move on to one of the two next steps, depending on what you want to do:
+## 2. Launch the translation editor
 
-## 2a. I want to add support for a new language
+Once you've started the new development build you've just installed, you can find the translation editor under `Settings -> Advanced -> Translation Editor`. Click "Launch Editor".
 
-Open the [OyasumiVR Language Template Downloader](https://raphiiko.github.io/OyasumiVR/i18n_template_download.html), and under **Option B**, click `Download fresh template`.
+<table align="center">
+<tr>
+<td><img src="https://github.com/Raphiiko/OyasumiVR/assets/111654848/ba38e005-a7fc-4fac-81c6-1eac05145a59" width="300"></td>
+<td><img src="https://github.com/Raphiiko/OyasumiVR/assets/111654848/523f0de7-7eb1-48ff-b921-aa8fffe444c1" width="300"></td>
+</tr>
+</table>
 
-![image](https://user-images.githubusercontent.com/111654848/232847404-d99d32bf-a562-49d2-870f-d00f01bf4f54.png)
- 
-This will give you a fresh template file to work with. If you open it up, you can see all the keys have `{PLACEHOLDER}` set as their value. This is what you are going to replace with the translations for the language you're translating to. More details will follow in step 3.
+From here, how to proceed should be fairly self-explanatory: 
+- If you want to edit or add translations for an already supported language, select it from the dropdown. You can then choose to download the most recent version of those translations, or to open a file for that language which you've previously saved to continue where you left off.
+- If you want to add translations for a language that is not supported yet, enter the identifier and do the same thing!
 
-## 2b. I want to add missing translations and/or improve existing translations
-
-Open the [OyasumiVR Language Template Downloader](https://raphiiko.github.io/OyasumiVR/i18n_template_download.html), and under **Option A**, choose the language you want to contribute to, and click `Download template`.
-
-![image](https://user-images.githubusercontent.com/111654848/232848045-93d307f8-c20a-490d-9d10-c25cf9052bed.png)
- 
-This will give you the language file with all current translations for the language you picked, plus placeholders for any missing translations. If you open it up, you can maybe see that some of the keys have `{PLACEHOLDER}` set as their value. This is what you are going to have to replace to add missing translations. Any existing translations at other keys can be updated in order to improve them if needed.
+<table align="center">
+<tr>
+<td><img src="https://github.com/Raphiiko/OyasumiVR/assets/111654848/8f74d90e-c710-4411-b1ae-8033bf61a068" width="300"></td>
+</tr>
+</table>
 
 ## 3. Translating
 
-To know what to translate from, you can get the English example file for reference. You can get this file by again opening the [OyasumiVR Language Template Downloader](https://raphiiko.github.io/OyasumiVR/i18n_template_download.html) and clicking `Download English example`. 
+From here, you can start translating! 
 
-![image](https://user-images.githubusercontent.com/111654848/232849632-79dfeeba-4589-4898-bc8e-bf19d0a87982.png)
+You'll notice that the editor might already give you some suggestions for some translations from the get-go. Use these to your advantage! As you complete more translations, you can have the editor check again to see if it can use your new translations to pre-fill any other keys that still have to be translated. 
 
-Structurally, this file will be identical to the template you downloaded in step 2a or 2b. The English example file is used as a baseline, and is always up to date with the latest translations. It therefore never has any missing translations, and can be used as a reference to translate from. Additionally, any missing keys for non-English languages will fall back on the English translation if needed.
+If there's a lot to translate, make sure to export plenty to ensure you don't lose any progress. You can always export, and open the file again later to continue where you left off.
 
 ### Special tokens
 Some translations might contain special syntax or tokens to support certain features:
@@ -58,7 +61,6 @@ In some cases, you might need to handle pluralisation. Often, in the case of man
 
 To support this, OyasumiVR's translations support Unicode's ICU syntax. You can find some simple documentation on this syntax [here](https://formatjs.io/docs/core-concepts/icu-syntax/#plural-format). You'll see that some of the English translation's values use this syntax in order to support pluralisation. For a reference on exactly which pluralisation categories your language supports that you can use, check [Unicode's table on pluralization rules](https://www.unicode.org/cldr/charts/43/supplemental/language_plural_rules.html) for any category that has a _cardinal type_.
 
-
 ## 4. Testing your translations
 
 Now that you have added your translations, you're going to want to test them. To do this, save the JSON file for your language somewhere and open OyasumiVR.
@@ -67,10 +69,9 @@ Next, in OyasumiVR, go to `Settings` -> `Advanced` -> `Load translation file`, a
 
 ![image](https://user-images.githubusercontent.com/111654848/232851440-92efcdff-9b1c-45e6-8c1c-994e517ad339.png)
 
-Now, if your translations don't load at all, there is likely something wrong with the formatting. In this case, paste the contents of your language file into a JSON parser like [https://jsonformatter.org/json-parser](https://jsonformatter.org/json-parser), and see if you can find the error.
-If this is something you get stuck on, feel free to contact me on Discord/Twitter or in a GitHub issue and I'll help you out!
+Now you can start checking your translations. See if there are any parts you might have missed, if all text flows correctly, if all the line breaks are in the right places and if you updated any links that they are still working. Basically just check if everything is formatted correctly. If you find any errors, you can just go back to update your translations and load the file again!
 
-Assuming your translations load fine, you can start checking them. See if there are any parts you might have missed, if all text flows correctly, if all the line breaks are in the right places and if you updated any links that they are still working. Basically just check if everything is formatted correctly. If you find any errors, you can just go back to update your translations and load the file again!
+For now, please note that testing date formatting and pluralization is not currently possible in this mode. 
 
 ## 5. Submit your new translations
 
@@ -90,3 +91,34 @@ If you are a first time contributor, please let me know:
 I can't give anything but my thanks to the people who choose to spend their time on this project. Thanks to this fantastic bunch of volunteers (hopefully soon including you!), more people are able to make use of OyasumiVR than would otherwise have been possible. I am incredibly grateful for that, and I hope this will keep improving more and more as time goes on. 
 
 If you're willing and looking to help us out, I very much hope to hear from you soon!
+
+
+***
+
+# Deprecated steps (That you can still use for now)
+
+## [Deprecated] 2a. I want to add support for a new language
+
+Open the [OyasumiVR Language Template Downloader](https://raphiiko.github.io/OyasumiVR/i18n_template_download.html), and under **Option B**, click `Download fresh template`.
+
+![image](https://user-images.githubusercontent.com/111654848/232847404-d99d32bf-a562-49d2-870f-d00f01bf4f54.png)
+ 
+This will give you a fresh template file to work with. If you open it up, you can see all the keys have `{PLACEHOLDER}` set as their value. This is what you are going to replace with the translations for the language you're translating to. More details will follow in step 3.
+
+## [Deprecated] 2b. I want to add missing translations and/or improve existing translations
+
+Open the [OyasumiVR Language Template Downloader](https://raphiiko.github.io/OyasumiVR/i18n_template_download.html), and under **Option A**, choose the language you want to contribute to, and click `Download template`.
+
+![image](https://user-images.githubusercontent.com/111654848/232848045-93d307f8-c20a-490d-9d10-c25cf9052bed.png)
+ 
+This will give you the language file with all current translations for the language you picked, plus placeholders for any missing translations. If you open it up, you can maybe see that some of the keys have `{PLACEHOLDER}` set as their value. This is what you are going to have to replace to add missing translations. Any existing translations at other keys can be updated in order to improve them if needed.
+
+## [Deprecated] 3. Translating
+
+To know what to translate from, you can get the English example file for reference. You can get this file by again opening the [OyasumiVR Language Template Downloader](https://raphiiko.github.io/OyasumiVR/i18n_template_download.html) and clicking `Download English example`. 
+
+![image](https://user-images.githubusercontent.com/111654848/232849632-79dfeeba-4589-4898-bc8e-bf19d0a87982.png)
+
+Structurally, this file will be identical to the template you downloaded in step 2a or 2b. The English example file is used as a baseline, and is always up to date with the latest translations. It therefore never has any missing translations, and can be used as a reference to translate from. Additionally, any missing keys for non-English languages will fall back on the English translation if needed.
+
+_...Continue with the rest of step 3 above!_
