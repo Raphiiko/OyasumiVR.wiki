@@ -1,3 +1,5 @@
+### Note: If you came here looking for updated info, this page is still outdated. I'll get to it some time soon!
+
 Some Oyasumi features can be controlled over OSC. 
 This page goes over the exact specification of how Oyasumi can be controlled this way.
 
