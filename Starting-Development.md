@@ -24,8 +24,8 @@ Following the linked guide, make sure to:
 1. Install Clang (e.g. through `winget install LLVM.LLVM`)
 2. Set the `LIBCLANG_PATH` environment variable to the `bin` directory of your LLVM install.
 
-#### Install the .NET 7 SDK
-Install the [.NET 7 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/7.0). This is required for building the SteamVR overlay sidecar.
+#### Install the .NET 8 SDK
+Install the [.NET 8 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/8.0). This is required for building the SteamVR overlay sidecar.
 
 ### Initializing the project
 Now that you've got all the prerequisites installed, we can start by setting up the project:
