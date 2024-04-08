@@ -25,7 +25,10 @@ Following the linked guide, make sure to:
 2. Set the `LIBCLANG_PATH` environment variable to the `bin` directory of your LLVM install.
 
 #### Install the .NET 8 SDK
-Install the [.NET 8 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/8.0). This is required for building the SteamVR overlay sidecar.
+Install the [.NET 8 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/8.0). This is required for building the SteamVR overlay and MDNS sidecars.
+
+#### Install ProtoC
+Install ProtocolBuffer's [ProtoC](https://github.com/protocolbuffers/protobuf/releases/tag/v26.1), and make sure it is available on your `PATH`.
 
 ### Initializing the project
 Now that you've got all the prerequisites installed, we can start by setting up the project:
