@@ -62,10 +62,10 @@ This folder contains the Rust code for OyasumiVR's elevated sidecar module. The 
 **MDNS Sidecar** (`/src-mdns-sidecar`)<br>
 This folder contains the .NET project that is OyasumiVR's MDNS sidecar module. This is used to advertise OyasumiVR's OSCQuery server over zeroconf/mdns, for other applications (like VRChat) to find it.
 
-**Rust Shared Library** (`/src-shared-rust`)<br>
+**Shared Library (Rust)** (`/src-shared-rust`)<br>
 This folder contains any Rust code that is shared between both the elevated sidecar, and the core. 
 
-**Rust Shared Library** (`/src-shared-ts`)<br>
+**Shared Library (TypeScript)** (`/src-shared-ts`)<br>
 This folder contains any TypeScript code that is shared between both the overlay UI, and the main UI. 
 
 **Protobuf Schemas** (`/proto`)
