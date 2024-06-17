@@ -57,7 +57,7 @@ This folder contains the .NET project that is OyasumiVR's SteamVR overlay. It is
 This folder contains the SvelteKit project that renders the UI for OyasumiVR's SteamVR overlay. It is used by the overlay sidecar for rendering most of the UI elements you see.
 
 **Elevated Sidecar** (`/src-elevated-sidecar`)<br>
-This folder contains the Rust code for OyasumiVR's elevated sidecar module. The elevated sidecar is an auxiliary process that is launched with administrative permissions. It is used by OyasumiVR to be able to control some things that require this level of permissions (such as GPU power limits through NVML), without requiring elevated permissions itself. The reason it exists is because if the main process would be run with elevation, the main window would not be interactable when using it through many popular overlays like [XSOverlay)(https://store.steampowered.com/app/1173510/XSOverlay/).
+This folder contains the Rust code for OyasumiVR's elevated sidecar module. The elevated sidecar is an auxiliary process that is launched with administrative permissions. It is used by OyasumiVR to be able to control some things that require this level of permissions (such as GPU power limits through NVML), without requiring elevated permissions itself. The reason it exists is because if the main process would be run with elevation, the main window would not be interactable when using it through many of the other SteamVR overlay applications.
 
 **MDNS Sidecar** (`/src-mdns-sidecar`)<br>
 This folder contains the .NET project that is OyasumiVR's MDNS sidecar module. This is used to advertise OyasumiVR's OSCQuery server over zeroconf/mdns, for other applications (like VRChat) to find it.
