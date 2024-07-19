@@ -1,6 +1,6 @@
 ## Why would I want to use this?
 
-If you want OyasumiVR to turn off your trackers, and then switch to using its sleeping animations, this hotfix is for you.
+If you use OyasumiVR to turn off your trackers, and then want to switch to using its sleeping animations, this hotfix is for you.
 
 ## What is the problem?
 
