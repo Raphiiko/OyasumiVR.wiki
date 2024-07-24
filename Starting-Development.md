@@ -138,7 +138,7 @@ Builds OyasumiVR in its entirety, including an installer bundle. Do note that th
 <tr>
 <td><code>build:sidecars</code></td>
 <td>
-Builds both the elevated sidecar, as well as the overlay sidecar.
+Builds all sidecars.
 </td>
 </tr>
 
