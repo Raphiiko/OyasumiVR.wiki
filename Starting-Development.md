@@ -179,12 +179,13 @@ Sets a new version number in all relevant files.
 </tr>
 
 <tr>
-<td><code>set-flavour &lt;DEV|STANDALONE|STEAM&gt;</code></td>
+<td><code>set-flavour &lt;DEV|STANDALONE|STEAM|STEAM_CN&gt;</code></td>
 <td>
 Sets the flavour to build and/or run, meant for making builds that require slightly different functionality.<br>
 <code>DEV</code>: The default. Every development build has this flavour set.<br>
 <code>STANDALONE</code>: For release builds distributed through GitHub, Gumroad and Booth.<br>
 <code>STEAM</code>: For release builds distributed through Steam.
+<code>STEAM_CN</code>: For release builds distributed through Steam to mainland China.
 </td>
 </tr>
 
