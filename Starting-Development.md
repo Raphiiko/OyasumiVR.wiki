@@ -5,7 +5,7 @@ In case you want to get started with developing on OyasumiVR, you're in the righ
 ### Installing Prerequisites
 
 #### NodeJS
-Start by installing [NodeJS](https://nodejs.org/en/download/). This is necessary for building the web frontend for the main UI, and running most of OyasumiVR's build scripts.
+Start by installing [NodeJS](https://nodejs.org/en/download/). This is necessary for building the web frontend for the main UI, and running most of OyasumiVR's build scripts. Sticking to the current LTS version should be good. If it's not compatible, Angular will tell you which version you need during the build process.
 
 #### Install Rust & Tauri
 
@@ -17,11 +17,11 @@ After you've followed their prerequisites, verify you have at least the followin
 - Rust Stable
 - The Tauri CLI
 
-#### Install Clang
-Next, you need to [install clang](https://rust-lang.github.io/rust-bindgen/requirements.html#windows). This is required for generating the bindings to OpenVR.
+#### Install Clang & LLVM
+Next, you need to [install clang](https://rust-lang.github.io/rust-bindgen/requirements.html#windows). This is required for generating the bindings to OpenVR. You need LLVM v17. With older or newer versions you'll run into build errors.
 
 Following the linked guide, make sure to:
-1. Install Clang (e.g. through `winget install LLVM.LLVM`)
+1. Install Clang (e.g. through `winget install LLVM.LLVM --version 17.0.6`)
 2. Set the `LIBCLANG_PATH` environment variable to the `bin` directory of your LLVM install.
 
 #### Install the .NET 8 SDK
