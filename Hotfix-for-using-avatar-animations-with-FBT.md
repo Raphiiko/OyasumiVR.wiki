@@ -4,7 +4,7 @@ If you use OyasumiVR to turn off your trackers, and then want to switch to using
 
 ## What is the problem?
 
-If you are using full body tracking and your trackers are then turned off, your avatar has to be reloaded before any locomotion animations become usable again. This affects the type of sleeping animations that affect your pose, like those provided by GoGo Loco. 
+If you are using full body tracking and your trackers are then turned off, your avatar has to be reloaded before any locomotion animations become usable again. This affects the type of sleeping animations that change your pose, like those provided by GoGo Loco. 
 
 The issue is that VRChat does not reload your avatar automatically after your trackers have turned off, and instead requires some user interaction, like opening your quick menu. In case you have OyasumiVR turn your trackers off while you're asleep, this will result in your avatar pretzeling up, until you do something that prompts VRChat to reload your avatar. 
 
