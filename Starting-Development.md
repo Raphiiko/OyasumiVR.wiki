@@ -143,14 +143,14 @@ Builds all sidecars.
 </tr>
 
 <tr>
-<td><code>build:sidecars:elevated</code></td>
+<td><code>build:sidecar:elevated</code></td>
 <td>
 Builds the elevated sidecar
 </td>
 </tr>
 
 <tr>
-<td><code>build:sidecars:overlay</code></td>
+<td><code>build:sidecar:overlay</code></td>
 <td>
 Builds the overlay sidecar
 </td>
@@ -158,7 +158,7 @@ Builds the overlay sidecar
 
 
 <tr>
-<td><code>build:sidecars:mdns</code></td>
+<td><code>build:sidecar:mdns</code></td>
 <td>
 Builds the MDNS sidecar
 </td>
