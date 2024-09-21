@@ -1,6 +1,6 @@
 ## Why would I want to use this?
 
-If you use OyasumiVR to turn off your trackers, and then want to switch to using its sleeping animations, this hotfix is for you.
+If you use OyasumiVR to turn off your trackers, and then want to switch to using its sleeping animations, this workaround is for you.
 
 ## What is the problem?
 
@@ -10,7 +10,7 @@ The issue is that VRChat does not reload your avatar automatically after your tr
 
 ## What does it do?
 
-When this hotfix is enabled, OyasumiVR will simulate you opening and closing your quick menu when it detects all your trackers have been turned off. This should coerce VRChat into reloading your avatar, so that you can continue to use locomotion animations after your trackers have been turned off.
+When this workaround is enabled, OyasumiVR will simulate you opening and closing your quick menu when it detects all your trackers have been turned off. This should coerce VRChat into reloading your avatar, so that you can continue to use locomotion animations after your trackers have been turned off.
 
 ## What else can I do about it?
 
